@@ -11,3 +11,5 @@ Some rules:
 *  The services should exchangeable among cells, the entire content (including implementation code) should be able to be transferred. 
 *  The services should the able to be loaded, started, stopped and unloaded within the cell life-cycle
 * The cell should be able to support many instances of the same service definition.
+
+One service may not be running on every cell of the tissue, when one request for a certain service arrives at any cells of the tissue the [service discovery](https://github.com/fernandohackbart/Biosphere/wiki/service-discovery) mechanism takes place to resolve where the service is running and where the client should be redirected to get access to the service.
