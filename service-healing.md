@@ -17,3 +17,5 @@ The operations can be divided in global (*tissue*) and local (*cell*), and follo
 externally the interfaces are
 * *Sensor*
 * *Effector*
+
+![autonomic-computing](https://github.com/fernandohackbart/Biosphere/blob/master/documentation/autonomic-computing.png)
