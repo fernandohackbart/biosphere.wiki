@@ -1,4 +1,4 @@
-Biosphere is one organic computing implementation using the concept of tissue that composes organs and are composed of [cells](https://github.com/fernandohackbart/Biosphere/wiki/cell). 
+Biosphere is one organic computing implementation using the concept of [tissue](https://github.com/fernandohackbart/Biosphere/wiki/tissue) that composes organs and are composed of [cells](https://github.com/fernandohackbart/Biosphere/wiki/cell) and serve [services] (https://github.com/fernandohackbart/Biosphere/wiki/services).
 
 ![Autonomic Computing](https://github.com/fernandohackbart/Biosphere/blob/master/documentation/autonomic-computing.png)
 
