@@ -5,7 +5,7 @@ The tissue design should follow some norms:
 *  Cell should be able to die without affecting the tissue or service. 
 *  The tissue DNA should keep the totality of the knowledge about the tissue cells, services and behaviors.
 
-The start of the Biosphere was on autonomic computing studies, the blog [Autonomic Behaviour blog](http://autonomicbehavior.blogspot.se/2012/09/dynamic-by-design.html) have some blog entries that are the beginning of the work.
+The start of the Biosphere was on autonomic computing studies, the blog [Autonomic Behaviour blog](http://autonomicbehavior.blogspot.se/2012/07/an-introduction.html) have some blog entries that are the beginning of the work.
 
 
 ![Autonomic Computing](https://github.com/fernandohackbart/Biosphere/blob/master/documentation/autonomic-computing.png)
