@@ -4,7 +4,7 @@ The services in the tissue are designed to follow autonomic computing philosophy
 
 The service should be able to be entirely described in the DNA, the service description is divided in two main parts:
 *  [service definition](https://github.com/fernandohackbart/Biosphere/wiki/service-definition)
-*  [service instancer](https://github.com/fernandohackbart/Biosphere/wiki/service-instance)
+*  [service instance](https://github.com/fernandohackbart/Biosphere/wiki/service-instance)
 
 Some rules:
 
