@@ -1,1 +1,3 @@
 The organic computing expands the initial conceptualization of autonomic computing initially designed by IBM.
+
+The current main site focusing on the organic computing is one site supported by the German governemt [Organic Computing Initiative](http://www.organic-computing.de)
