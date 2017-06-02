@@ -1,6 +1,7 @@
 Biosphere is one [organic computing](https://github.com/fernandohackbart/Biosphere/wiki/organic-computing) oriented implementation using the concept of [tissue](https://github.com/fernandohackbart/Biosphere/wiki/tissue) that composes organs and are composed of [cells](https://github.com/fernandohackbart/Biosphere/wiki/cell) and serve [services](https://github.com/fernandohackbart/Biosphere/wiki/services), the components share one [DNA] the keeps the identity of the tissue consistent.
 
 Some highlights of the Biosphere implementation:
+* Biosphere is a pure distributed system, not single point of failure of central administration component.
 * The DNA is replicated and assured consistent by using the [DNA blockchain](https://github.com/fernandohackbart/Biosphere/wiki/DNA-blockchain) technology.
 * The tissue ensures autonomic behavior by using foundations of [autonomic computing](https://github.com/fernandohackbart/Biosphere/wiki/autonomic-computing) and [organic computing](https://github.com/fernandohackbart/Biosphere/wiki/organic-computing)
 * The tissue ensures autonomic behavior by using one [ontology based knowledge structure](https://github.com/fernandohackbart/Biosphere/wiki/ontology-based-knowledge-structure).
@@ -8,6 +9,7 @@ Some highlights of the Biosphere implementation:
 * In a public tissue the [follow the sun strategy](https://github.com/fernandohackbart/Biosphere/wiki/follow-the-sun-strategy) can be used for renting computing power
 * This project is being implemented using the [Eclipse](https://github.com/fernandohackbart/Biosphere/wiki/Eclipse), [Gradle](https://github.com/fernandohackbart/Biosphere/wiki/Gradle), [FreeMind](https://github.com/fernandohackbart/Biosphere/wiki/FreeMind) and [Protégé](https://github.com/fernandohackbart/Biosphere/wiki/Prot%C3%A9g%C3%A9) tools
 * The tissue delivers events on components using [EDA (event delivery architecture)](https://github.com/fernandohackbart/Biosphere/wiki/EDA-(event-delivery-architecture))
+* No central certificate authority is used in the signature of cell certificates, the cell generates its own key pair and is recognized as per its public certificate that is shared through the DNA.
 
 The tissue design should follow some norms:
 *  The tissue itself benefits from the those definitions, the capabilities of the tissue are found also in each cell, and the relationship between the cell and the tissue should be described in a way that any cell could affect the tissue to heal a service and the tissue could affect a cell to heal one service.
