@@ -3,3 +3,4 @@ The start of the Biosphere was on [autonomic computing](http://www-03.ibm.com/au
 
 ![Autonomic Computing](https://github.com/fernandohackbart/Biosphere/blob/master/documentation/autonomic-computing.png)
 
+For more information please visit the [Wikipedia page](https://en.wikipedia.org/wiki/Autonomic_computing).
