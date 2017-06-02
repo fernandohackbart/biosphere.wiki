@@ -1,1 +1,1 @@
-organic computing
+The organic computing expands the initial conceptualization of autonomic computing initially designed by IBM.
