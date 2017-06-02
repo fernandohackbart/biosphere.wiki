@@ -1,1 +1,4 @@
-Protégé
+_"Protégé is a free, open source ontology editor and a knowledge management system. Protégé provides a graphic user interface to define ontologies. It also includes deductive classifiers to validate that models are consistent and to infer new information based on the analysis of an ontology. Like Eclipse, Protégé is a framework for which various other projects suggest plugins. This application is written in Java and heavily uses Swing to create the user interface. Protégé recently has over 300,000 registered users.[4] According to a 2009 book it is "the leading ontological engineering tool"."_
+
+
+For more information please check the [Wikipedia page](https://en.wikipedia.org/wiki/Prot%C3%A9g%C3%A9_(software)).
