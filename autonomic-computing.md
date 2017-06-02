@@ -24,6 +24,7 @@ _Others such as Poslad [7] and Nami and Bertel [9] have expanded on the set of s
 * _Self-management (also called self-governance): A system that manages itself without external intervention. What is being managed can vary dependent on the system and application. Self -management also refers to a set of self-star processes such as autonomic computing rather than a single self-star process;_
 * _Self-description (also called self-explanation or Self-representation): A system explains itself. It is capable of being understood (by humans) without further explanation._
 * _See also: Reflection (computer programming)_
+
 _IBM has set forth eight conditions that define an autonomic system:[10]_
 
 _The system must_
