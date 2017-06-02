@@ -2,7 +2,7 @@ Biosphere is one [organic computing](https://github.com/fernandohackbart/Biosphe
 
 Some highlights of the Biosphere implementation:
 * The DNA is replicated and assured consistent by using the [DNA blockchain](https://github.com/fernandohackbart/Biosphere/wiki/DNA-blockchain) technology.
-* The tissue ensures autonomic behavior by using foundations of [autonomic computing](https://github.com/fernandohackbart/Biosphere/wiki/autonomic-computingl) and [organic computing](https://github.com/fernandohackbart/Biosphere/wiki/organic-computing)
+* The tissue ensures autonomic behavior by using foundations of [autonomic computing](https://github.com/fernandohackbart/Biosphere/wiki/autonomic-computing) and [organic computing](https://github.com/fernandohackbart/Biosphere/wiki/organic-computing)
 * The tissue ensures autonomic behavior by using one [ontology based knowledge structure](https://github.com/fernandohackbart/Biosphere/wiki/ontology-based-knowledge-structure).
 * The tissue assures computing power by using a [viral cell allocation strategy](https://github.com/fernandohackbart/Biosphere/wiki/viral-cell-allocation-strategy)
 * In a public tissue the [follow the sun strategy](https://github.com/fernandohackbart/Biosphere/wiki/follow-the-sun-strategy) can be used for renting computing power
