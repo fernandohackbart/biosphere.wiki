@@ -1,4 +1,4 @@
-Biosphere is one [organic computing](http://www.organic-computing.de/) oriented implementation using the concept of [tissue](https://github.com/fernandohackbart/Biosphere/wiki/tissue) that composes organs and are composed of [cells](https://github.com/fernandohackbart/Biosphere/wiki/cell) and serve [services](https://github.com/fernandohackbart/Biosphere/wiki/services), the components share one [DNA] the keeps the identity of the tissue consistent.
+Biosphere is one [organic computing](https://github.com/fernandohackbart/Biosphere/wiki/organic-computing) oriented implementation using the concept of [tissue](https://github.com/fernandohackbart/Biosphere/wiki/tissue) that composes organs and are composed of [cells](https://github.com/fernandohackbart/Biosphere/wiki/cell) and serve [services](https://github.com/fernandohackbart/Biosphere/wiki/services), the components share one [DNA] the keeps the identity of the tissue consistent.
 
 Some highlights of the Biosphere implementation:
 * The DNA is replicated and assured consistent by using the [DNA blockchain](https://github.com/fernandohackbart/Biosphere/wiki/DNA-blockchain) technology.
