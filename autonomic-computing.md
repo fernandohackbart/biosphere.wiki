@@ -24,5 +24,24 @@ _Others such as Poslad [7] and Nami and Bertel [9] have expanded on the set of s
 * _Self-management (also called self-governance): A system that manages itself without external intervention. What is being managed can vary dependent on the system and application. Self -management also refers to a set of self-star processes such as autonomic computing rather than a single self-star process;_
 * _Self-description (also called self-explanation or Self-representation): A system explains itself. It is capable of being understood (by humans) without further explanation._
 * _See also: Reflection (computer programming)_
-"
+_IBM has set forth eight conditions that define an autonomic system:[10]_
 
+_The system must_
+
+* _know itself in terms of what resources it has access to, what its capabilities and limitations are and how and why it is connected to other systems._
+* _be able to automatically configure and reconfigure itself depending on the changing computing environment._
+* _be able to optimize its performance to ensure the most efficient computing process._
+* _be able to work around encountered problems by either repairing itself or routing functions away from the trouble._
+* _detect, identify and protect itself against various types of attacks to maintain overall system security and integrity._
+* _The system must be able to adapt to its environment as it changes, interacting with neighboring systems and establishing communication protocols._
+* _rely on open standards and cannot exist in a proprietary environment._
+* _anticipate the demand on its resources while keeping transparent to users._
+
+_Even though the purpose and thus the behaviour of autonomic systems vary from system to system, every autonomic system should be able to exhibit a minimum set of properties to achieve its purpose:_
+
+* _Automatic: This essentially means being able to self-control its internal functions and operations. As such, an autonomic system must be self-contained and able to start-up and operate without any manual intervention or external help. Again, the knowledge required to bootstrap the system (Know-how) must be inherent to the system._
+* _Adaptive: An autonomic system must be able to change its operation (i.e., its configuration, state and functions). This will allow the system to cope with temporal and spatial changes in its operational context either long term (environment customisation/optimisation) or short term (exceptional conditions such as malicious attacks, faults, etc.)._
+* _Aware: An autonomic system must be able to monitor (sense) its operational context as well as its internal state in order to be able to assess if its current operation serves its purpose. Awareness will control adaptation of its operational behaviour in response to context or state changes._
+
+
+"
