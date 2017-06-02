@@ -1,0 +1,1 @@
+EDA (event delivery architecture)
