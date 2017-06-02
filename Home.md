@@ -7,7 +7,7 @@ Some highlights of the Biosphere implementation:
 * The tissue assures computing power by using a [viral cell allocation strategy](https://github.com/fernandohackbart/Biosphere/wiki/viral-cell-allocation-strategy)
 * In a public tissue the [follow the sun strategy](https://github.com/fernandohackbart/Biosphere/wiki/follow-the-sun-strategy) can be used for renting computing power
 * This project is being implemented using the [Eclipse](https://github.com/fernandohackbart/Biosphere/wiki/Eclipse), [Gradle](https://github.com/fernandohackbart/Biosphere/wiki/Gradle), [FreeMind](https://github.com/fernandohackbart/Biosphere/wiki/FreeMind) and [Protégé](https://github.com/fernandohackbart/Biosphere/wiki/Prot%C3%A9g%C3%A9) tools
-* The tissue delivers events on components using [EDA (event delivery architecture)]
+* The tissue delivers events on components using [EDA (event delivery architecture)](https://github.com/fernandohackbart/Biosphere/wiki/EDA-(event-delivery-architecture))
 
 The tissue design should follow some norms:
 *  The tissue itself benefits from the those definitions, the capabilities of the tissue are found also in each cell, and the relationship between the cell and the tissue should be described in a way that any cell could affect the tissue to heal a service and the tissue could affect a cell to heal one service.
