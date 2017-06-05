@@ -10,6 +10,7 @@ Some highlights of the Biosphere implementation:
 * This project is being implemented using the [Eclipse](https://github.com/fernandohackbart/Biosphere/wiki/Eclipse), [Gradle](https://github.com/fernandohackbart/Biosphere/wiki/Gradle), [FreeMind](https://github.com/fernandohackbart/Biosphere/wiki/FreeMind) and [Protégé](https://github.com/fernandohackbart/Biosphere/wiki/Prot%C3%A9g%C3%A9) tools
 * The tissue delivers events on components using [EDA (event delivery architecture)](https://github.com/fernandohackbart/Biosphere/wiki/EDA-(event-delivery-architecture))
 * No central certificate authority is used in the signature of cell certificates, the cell generates its own key pair and is recognized as per its public certificate that is shared through the DNA. This called the [tissue trust assurance](https://github.com/fernandohackbart/Biosphere/wiki/tissue-trust-assurance) implementation.
+* The tissue oriented architecture helps the implementation of defense mechanisms and healing mechanisms that mimic natural tissues, the topic [tissue recovery](https://github.com/fernandohackbart/Biosphere/wiki/TissueRecovery) explains better the approach on how Biosphere is expected to handle corrective actions.
 
 The tissue design should follow some norms:
 *  The tissue itself benefits from the those definitions, the capabilities of the tissue are found also in each cell, and the relationship between the cell and the tissue should be described in a way that any cell could affect the tissue to heal a service and the tissue could affect a cell to heal one service.
