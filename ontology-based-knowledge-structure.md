@@ -4,4 +4,6 @@ For more information please visit the [Wikipedia page](https://en.wikipedia.org/
 
 Also a good reference is the [semantic web](https://en.wikipedia.org/wiki/Semantic_Web) page in Wikipedia.
 
+The release 0.1 of the ontology (still a draft)
+
 ![TissueAutonomicBehavior-Ontology-EN-0.1.png](https://github.com/fernandohackbart/Biosphere/blob/master/documentation/Images/TissueAutonomicBehavior-Ontology-EN-0.1.png)
