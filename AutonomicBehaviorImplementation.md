@@ -1,16 +1,18 @@
-Autonomit behavior
+Autonomic behavior
 
-Actors
+- Actors
 	- Monitor
 	- Analyzer
 	- Planner
 	- Executor
 
-Components
+- Components
 	- Tissue
 	- Cell 
 	- Service
-	
+
+The description of each one of the actors:
+
 - Monitor
 	- Runs on all cells
 	- Get metrics definitions for the components from DNA
