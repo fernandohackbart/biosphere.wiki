@@ -1,12 +1,15 @@
 Autonomit behavior
-- Monitor
-- Analyzer
-- Planner
-- Executor
 
-- Tissue
-- Cell 
-- Service
+Actors
+	- Monitor
+	- Analyzer
+	- Planner
+	- Executor
+
+Components
+	- Tissue
+	- Cell 
+	- Service
 	
 - Monitor
 	- Runs on all cells
