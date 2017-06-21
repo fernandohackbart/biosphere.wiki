@@ -2,7 +2,7 @@ Biosphere is one [organic computing](https://github.com/fernandohackbart/Biosphe
 
 The concept of tissue and cells is very close to the concepts of the [reactive manifesto](http://www.reactivemanifesto.org/), currently the Biosphere implementation is being revised to be migrated to a Scala/Akka actor model implementation. 
 
-The metric collection/goals model works better with a data stream topology, also the service concept into the Biosphere concept is better implemented as actors using Akka core and Akka HTTP along with Akka Streams.
+The metric collection/goals model works better with a data stream topology, also the service concept into the Biosphere concept is better implemented as actors using Akka core and Akka HTTP along with Akka Streams, for more information about Akka check the [Akka website](http://akka.io/).
 
 The current code is frozen until the Actor based implementation research is done and the Biosphere starts to be implemented as actors.
 
