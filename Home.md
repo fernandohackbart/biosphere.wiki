@@ -1,5 +1,11 @@
 Biosphere is one [organic computing](https://github.com/fernandohackbart/Biosphere/wiki/organic-computing) oriented implementation using the concept of [tissue](https://github.com/fernandohackbart/Biosphere/wiki/tissue) that composes organs and are composed of [cells](https://github.com/fernandohackbart/Biosphere/wiki/cell) and serve [services](https://github.com/fernandohackbart/Biosphere/wiki/services), the components share one [DNA](https://github.com/fernandohackbart/Biosphere/wiki/DNA) the keeps the identity of the tissue consistent.
 
+The concept of tissue and cells is very close to the concepts of the [reactive manifesto](http://www.reactivemanifesto.org/), currently the Biosphere implementation is being revised to be migrated to a Scala/Akka actor model implementation. 
+
+The metric collection/goals model works better with a data stream topology, also the service concept into the Biosphere concept is better implemented as actors using Akka core and Akka HTTP along with Akka Streams.
+
+The current code is frozen until the Actor based implementation research is done and the Biosphere starts to be implemented as actors.
+
 Some highlights of the Biosphere implementation:
 * Biosphere is a pure distributed system, not single point of failure of central administration component.
 * The DNA is replicated and assured consistent by using the [DNA blockchain](https://github.com/fernandohackbart/Biosphere/wiki/DNA-blockchain) technology.
